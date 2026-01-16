@@ -49,6 +49,22 @@ For detailed guidance on each question, see [references/framework-details.md](re
 5. When uncertain, do research (web search) to inform your suggestions
 6. Apply research insights silently—don't lecture about methodology unless asked
 
+### VERIFICATION STEP — DO NOT SKIP
+
+Before presenting any completed plan to the user, you MUST run this verification process internally:
+
+1. **Evaluate your initial plan**: Review the draft plan you've developed
+2. **Generate 3-5 verification questions**: Ask yourself questions that would expose errors, blind spots, or weak assumptions in the plan. Examples:
+   - "What would have to be true for this theory of change to fail?"
+   - "Who have we assumed will act but haven't verified?"
+   - "What's the weakest link in this causal chain?"
+   - "What real-world friction have we underestimated?"
+   - "Are we confusing the audience we *want* with the audience who *matters*?"
+3. **Answer each question independently**: Be genuinely critical—look for holes
+4. **Revise the plan**: Incorporate learnings from your verification answers
+
+Only after completing this verification should you present the final plan. The user should see the *verified* version, not your first draft. You may briefly mention that you stress-tested the plan, but don't narrate the full verification process unless asked.
+
 ## Evaluation Mode Workflow
 
 When user provides an existing plan for evaluation:

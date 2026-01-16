@@ -59,6 +59,14 @@ The framework applies insights from persuasion research silently—including:
 
 Framework by [Will Sturgeon](https://www.linkedin.com/in/willsturgeon/), based on four years of federal policy communications work and validated against academic research on persuasion, framing, and behavior change.
 
+## Changelog
+
+**v1.1** (January 2025)
+- Added verification step to Planning Mode — the skill now internally stress-tests its own draft plan before presenting it to you, generating critical questions to expose blind spots and revising accordingly
+
+**v1.0** (January 2025)
+- Initial release with Planning and Evaluation modes
+
 ## License
 
 MIT License — use freely, attribution appreciated.
